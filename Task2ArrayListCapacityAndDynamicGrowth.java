@@ -1,15 +1,9 @@
 
-import java.util.ArrayList;
-
 public class Task2ArrayListCapacityAndDynamicGrowth {
 
     public static void main(String[] args) {
         System.out.println("================ ЕМУЛЯТОР ВНУТРІШНЬОЇ БУДОВИ ARRAYLIST (ПІД КАПОТОМ) ================");
         var emulator = new CustomArrayCapacityEmulator<String>();
-        var raw = new ArrayList<>();
-        raw.add("Рядок");
-        raw.add(42);
-        raw.add(3.14);
         System.out.println("[ІНІЦІАЛІЗАЦІЯ]: Створено CustomArrayCapacityEmulator<String> | size = "
                 + emulator.size() + " | capacity = " + emulator.getCapacity());
 
