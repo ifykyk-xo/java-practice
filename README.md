@@ -19,3 +19,4 @@
 | [Task2WorkstationConfigurator.java](Task2WorkstationConfigurator.java) | Задание 2 — конфигуратор ПК |
 | [Task2SmartPaymentAndAuditGateway.java](Task2SmartPaymentAndAuditGateway.java) | Задание 2 — платёжный шлюз и аудит (интерфейсы, полиморфизм) |
 | [Task2ArrayListCapacityAndDynamicGrowth.java](Task2ArrayListCapacityAndDynamicGrowth.java) | Задание 2 — эмулятор ArrayList (ёмкость и динамический рост) |
+| [Task2PaymentFilterAndAudit.java](Task2PaymentFilterAndAudit.java) | Задание 2 — платёжный фильтр и аудит (Iterator.remove, HashSet, чёрный список) |
